@@ -1,0 +1,7 @@
+torch
+transformers
+sounddevice
+soundfile
+scipy
+numpy
+silero-vad
